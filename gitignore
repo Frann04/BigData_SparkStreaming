@@ -1,0 +1,18 @@
+# Carpetas que genera Spark Streaming al ejecutar
+buffer_punto*/
+entrada_stream/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Spark
+metastore_db/
+spark-warehouse/
+derby.log
+
+# Sistema / editores
+.DS_Store
+.vscode/
+.idea/
